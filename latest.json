@@ -1,0 +1,11 @@
+{
+  "version": "1.1.0",
+  "versionCode": 10100,
+  "released": "Dec 29, 2026",
+  "url": "https://drive.google.com/drive/folders/1raekFMkehUTv30HixWnqYaPVZ9JRtPX9",
+  "notes": [
+    "Hub now checks for updates when it opens and shows what's new, with a Download button.",
+    "New Permissions checklist (Settings > More > Permissions).",
+    "New Crash log (Settings > More > Crash log)."
+  ]
+}
